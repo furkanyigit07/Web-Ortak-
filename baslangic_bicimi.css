@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: #f5f7fa;
+    color: #202b39;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border: 1px solid #d6dde5;
+    border-radius: 0.75rem;
+    background: #fff;
+}
+
+h1 {
+    color: #144e68;
+}
+
+section {
+    border-top: 1px solid #d6dde5;
+    padding-top: 1rem;
+}
